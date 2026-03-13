@@ -82,8 +82,8 @@ Female
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/yourusername/age-gender-detection.git
-cd age-gender-detection
+git clone https://github.com/siddhik-reddy/Age-and-Gender-Detection.git
+cd Age-and-Gender-Detection
 ```
 
 ### 2. Install Dependencies
